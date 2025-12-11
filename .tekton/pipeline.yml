@@ -1,0 +1,12 @@
+apiVersion: tekton.dev/v1beta1
+kind: Pipeline
+metadata:
+  name: final-pipeline
+spec:
+  tasks:
+    - name: nose-tests
+      taskRef:
+        name: nose-test
+    - name: cleanup
+      taskRef:
+        name: cleanup
